@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karyana Grocery Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Karyana Grocery Store</h1>
+    </header>
+    <main>
+        <section id="add-product">
+            <h2>Add New Product</h2>
+            <form id="product-form">
+                <label for="product-name">Product Name:</label>
+                <input type="text" id="product-name" required>
+
+                <label for="product-price">Price per Unit:</label>
+                <input type="number" id="product-price" step="0.01" min="0" required>
+
+                <label for="product-quantity">Quantity:</label>
+                <input type="number" id="product-quantity" step="0.01" min="0" required>
+
+                <label for="product-unit">Measuring Unit:</label>
+                <select id="product-unit" required>
+                    <option value="kg">kg</option>
+                    <option value="piece">piece</option>
+                    <option value="liter">liter</option>
+                    <option value="dozen">dozen</option>
+                    <option value="gram">gram</option>
+                    <option value="ml">ml</option>
+                    <option value="pack">pack</option>
+                </select>
+
+                <button type="submit">Add Product</button>
+            </form>
+        </section>
+        <section id="product-list">
+            <h2>Available Products</h2>
+            <input type="text" id="search-input" placeholder="Search by name or inventory number..." />
+            <table id="products-table">
+                <thead>
+                    <tr>
+                        <th>Inventory Number</th>
+                        <th>Name</th>
+                        <th>Price per Unit</th>
+                        <th>Quantity</th>
+                        <th>Total Value</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="products-body">
+                    <!-- Products will be inserted here -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
